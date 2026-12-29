@@ -18,26 +18,24 @@ export default function Home() {
       />
       <h1 className="text-2xl font-semibold tracking-tight">{site.name}</h1>
       <p className="leading-relaxed text-black/70 dark:text-white/70">
-        I&apos;ve written software for about 14 years. I run a one-person shop,{" "}
+        I&apos;ve been writing software for about 14 years. Today I run{" "}
         <a href="https://goodrobotco.com" className={link}>
           Good Robot Co
         </a>
-        . Clients have included an emergency shelter program, a tutoring agency, and orthotics and
-        prosthetics clinics.
+        , a one-person shop. I&apos;ve built for an emergency shelter program, a tutoring agency,
+        and orthotics and prosthetics clinics.
       </p>
       <p className="leading-relaxed text-black/70 dark:text-white/70">
-        On the side I&apos;m building a mahjong project for learning, playing, and scoring.
+        I&apos;m also working on a mahjong project. Learning, playing, scoring.
       </p>
       <p className="leading-relaxed text-black/70 dark:text-white/70">
-        Away from the screen I paint in oils, which is my favorite thing. Also pickleball, mahjong,
-        slow travel, running, writing, and learning everything.
+        I paint in oils. It&apos;s my favorite thing. I also play pickleball and mahjong, travel
+        slowly, run, write, and try to learn everything.
       </p>
       <p className="leading-relaxed text-black/70 dark:text-white/70">
-        How am I growing? Right now, by learning to paint and doing inner work on myself.
+        How am I growing? I&apos;m learning to paint, and I&apos;m doing inner work on myself.
       </p>
-      <p className="leading-relaxed text-black/70 dark:text-white/70">
-        I share all of it with Toby, my 12-year-old dog.
-      </p>
+      <p className="leading-relaxed text-black/70 dark:text-white/70">My dog Toby is 12.</p>
       <nav className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
         {socials.map((s) => {
           const isHttp = s.href.startsWith("http");

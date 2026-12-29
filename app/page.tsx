@@ -22,8 +22,11 @@ export default function Home() {
         <a href="https://goodrobotco.com" className={link}>
           Good Robot Co
         </a>
-        . Clients have included SWAPP (emergency shelter intake), Let&apos;s Learn Together (a
-        tutoring agency), and orthotics and prosthetics clinics.
+        . Clients have included an emergency shelter program, a tutoring agency, and orthotics and
+        prosthetics clinics.
+      </p>
+      <p className="leading-relaxed text-black/70 dark:text-white/70">
+        On the side I&apos;m building a mahjong project for learning, playing, and scoring.
       </p>
       <p className="leading-relaxed text-black/70 dark:text-white/70">
         Away from the screen I paint in oils, which is my favorite thing. Also pickleball, mahjong,

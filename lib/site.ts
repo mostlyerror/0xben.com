@@ -110,6 +110,9 @@ export const socials: {
   followers: number | null;
 }[] = [
   { label: "cow2.art", href: "https://cow2.art", followers: null },
+  { label: "Instagram @beeteepee_", href: "https://www.instagram.com/beeteepee_/", followers: null },
+  { label: "Instagram @ben_makes_marks", href: "https://www.instagram.com/ben_makes_marks/", followers: null },
+  { label: "TikTok", href: "https://www.tiktok.com/@ben_makes_marks", followers: null },
   { label: "GitHub", href: "https://github.com/mostlyerror", followers: null },
   { label: "Good Robot Co", href: "https://goodrobotco.com", followers: null },
   { label: "Email", href: "mailto:benjamintpoon@gmail.com", followers: null },

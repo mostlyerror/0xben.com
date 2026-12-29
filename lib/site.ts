@@ -109,7 +109,6 @@ export const socials: {
   href: string;
   followers: number | null;
 }[] = [
-  { label: "X / Twitter", href: "https://x.com/mostly_error", followers: null },
   { label: "GitHub", href: "https://github.com/mostlyerror", followers: null },
   { label: "Good Robot Co", href: "https://goodrobotco.com", followers: null },
   { label: "Email", href: "mailto:benjamintpoon@gmail.com", followers: null },

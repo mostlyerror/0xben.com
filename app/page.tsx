@@ -1,6 +1,9 @@
 import Image from "next/image";
 import { site, socials } from "@/lib/site";
 
+const link =
+  "font-medium underline decoration-black/25 underline-offset-4 hover:decoration-current dark:decoration-white/30";
+
 // The whole site. One screen: who this is and where to find him.
 export default function Home() {
   return (
@@ -14,7 +17,17 @@ export default function Home() {
         className="size-[72px] rounded-full object-cover ring-1 ring-black/10 dark:ring-white/15"
       />
       <h1 className="text-2xl font-semibold tracking-tight">{site.name}</h1>
-      <p className="leading-relaxed text-black/70 dark:text-white/70">{site.tagline}</p>
+      <p className="leading-relaxed text-black/70 dark:text-white/70">
+        I&apos;ve written software for about 14 years. I run a one-person shop,{" "}
+        <a href="https://goodrobotco.com" className={link}>
+          Good Robot Co
+        </a>
+        , and right now I build software for orthotics and prosthetics clinics.
+      </p>
+      <p className="leading-relaxed text-black/70 dark:text-white/70">
+        Away from the screen I paint in oils, dance salsa and bachata, play pickleball, and host
+        mahjong nights.
+      </p>
       <nav className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
         {socials.map((s) => {
           const isHttp = s.href.startsWith("http");
@@ -24,7 +37,7 @@ export default function Home() {
               href={s.href}
               target={isHttp ? "_blank" : undefined}
               rel={isHttp ? "noopener noreferrer" : undefined}
-              className="font-medium underline decoration-black/25 underline-offset-4 hover:decoration-current dark:decoration-white/30"
+              className={link}
             >
               {s.label}
             </a>

@@ -32,10 +32,6 @@ export default function Home() {
         I paint in oils. It&apos;s my favorite thing. I also play pickleball and mahjong, travel
         slowly, run, write, and try to learn everything.
       </p>
-      <p className="leading-relaxed text-black/70 dark:text-white/70">
-        I find that the fear of creating and sharing my art to others closely mirrors the fear of
-        vulnerability in relationships, and therefore is a blocker to true intimacy.
-      </p>
       <p className="leading-relaxed text-black/70 dark:text-white/70">My dog Toby is 12.</p>
       <nav className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
         {socials.map((s) => {

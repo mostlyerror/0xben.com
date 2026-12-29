@@ -22,11 +22,15 @@ export default function Home() {
         <a href="https://goodrobotco.com" className={link}>
           Good Robot Co
         </a>
-        , and right now I build software for orthotics and prosthetics clinics.
+        . Clients have included SWAPP (emergency shelter intake), Let&apos;s Learn Together (a
+        tutoring agency), and orthotics and prosthetics clinics.
       </p>
       <p className="leading-relaxed text-black/70 dark:text-white/70">
-        Away from the screen I paint in oils, dance salsa and bachata, play pickleball, and host
-        mahjong nights.
+        On the side I&apos;m building Cow2, a timed drawing practice app for iPad.
+      </p>
+      <p className="leading-relaxed text-black/70 dark:text-white/70">
+        Away from the screen: pickleball, mahjong, slow travel, running, writing, and learning
+        everything.
       </p>
       <nav className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
         {socials.map((s) => {

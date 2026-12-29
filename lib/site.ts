@@ -12,7 +12,7 @@ export const site = {
   avatar: "/ben.jpg",
   // The big sentence at the top. Keep it short and human.
   headline: "sup nerds 👋",
-  tagline: "I paint, dance, host mahjong nights, and build software.",
+  tagline: "I build software. Also pickleball, mahjong, slow travel, running, writing, and learning everything.",
   // A short paragraph or two. Plain strings = separate paragraphs.
   bio: [
     "I'm Ben. I paint in oils, dance salsa and bachata, play pickleball most days, host mahjong nights for friends, and cook, run, read, and meditate in between.",

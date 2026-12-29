@@ -18,21 +18,21 @@ export default function Home() {
       />
       <h1 className="text-2xl font-semibold tracking-tight">{site.name}</h1>
       <p className="leading-relaxed text-black/70 dark:text-white/70">
-        I&apos;ve been writing software for about 14 years. Today I run{" "}
+        👋 I&apos;ve been writing software for about 14 years. Today I run{" "}
         <a href="https://goodrobotco.com" className={link}>
           Good Robot Co
         </a>
-        , a one-person shop. I&apos;ve built for an emergency shelter program, a tutoring agency,
-        and orthotics and prosthetics clinics.
+        , a one-person shop consulting on a variety of technical projects from healthcare, to
+        education, hospitality, and government agencies.
       </p>
       <p className="leading-relaxed text-black/70 dark:text-white/70">
-        I&apos;m also working on a mahjong project. Learning, playing, scoring.
+        I draw and paint. It&apos;s my favorite thing. I also play pickleball and mahjong, run and
+        work out, cook, travel slowly, and I&apos;m generally curious about everything. I will
+        never stop learning and growing.
       </p>
       <p className="leading-relaxed text-black/70 dark:text-white/70">
-        I paint in oils. It&apos;s my favorite thing. I also play pickleball and mahjong, travel
-        slowly, run, write, and try to learn everything.
+        My dog Toby just turned 12 and we&apos;re cherishing our time together.
       </p>
-      <p className="leading-relaxed text-black/70 dark:text-white/70">My dog Toby is 12.</p>
       <nav className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
         {socials.map((s) => {
           const isHttp = s.href.startsWith("http");

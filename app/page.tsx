@@ -29,6 +29,12 @@ export default function Home() {
         Away from the screen I paint in oils, which is my favorite thing. Also pickleball, mahjong,
         slow travel, running, writing, and learning everything.
       </p>
+      <p className="leading-relaxed text-black/70 dark:text-white/70">
+        How am I growing? Right now, by learning to paint and doing inner work on myself.
+      </p>
+      <p className="leading-relaxed text-black/70 dark:text-white/70">
+        I share all of it with Toby, my 12-year-old dog.
+      </p>
       <nav className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
         {socials.map((s) => {
           const isHttp = s.href.startsWith("http");

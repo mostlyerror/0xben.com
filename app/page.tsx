@@ -29,8 +29,8 @@ export default function Home() {
         On the side I&apos;m building Cow2, a timed drawing practice app for iPad.
       </p>
       <p className="leading-relaxed text-black/70 dark:text-white/70">
-        Away from the screen: pickleball, mahjong, slow travel, running, writing, and learning
-        everything.
+        Away from the screen I paint in oils, which is my favorite thing. Also pickleball, mahjong,
+        slow travel, running, writing, and learning everything.
       </p>
       <nav className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
         {socials.map((s) => {

@@ -109,10 +109,10 @@ export const socials: {
   href: string;
   followers: number | null;
 }[] = [
-  { label: "@beeteepee_", href: "https://www.instagram.com/beeteepee_/", followers: null },
-  { label: "GitHub", href: "https://github.com/mostlyerror", followers: null },
   { label: "Good Robot Co", href: "https://goodrobotco.com", followers: null },
   { label: "Email", href: "mailto:benjamintpoon@gmail.com", followers: null },
+  { label: "GitHub", href: "https://github.com/mostlyerror", followers: null },
+  { label: "@beeteepee_", href: "https://www.instagram.com/beeteepee_/", followers: null },
 ];
 
 // ── Projects (Marc Lou's "startups" section) ──

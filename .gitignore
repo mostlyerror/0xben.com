@@ -51,3 +51,6 @@ next-env.d.ts
 
 # graphify (regenerable output/cache)
 graphify-out/
+
+# private writing drafts
+content/drafts/

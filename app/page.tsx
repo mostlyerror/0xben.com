@@ -33,7 +33,7 @@ export default function Home() {
       <p className="leading-relaxed text-black/70 dark:text-white/70">
         My dog Toby just turned 12 and we&apos;re cherishing our time together.
       </p>
-      <nav className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
+      <nav className="flex gap-x-3 whitespace-nowrap text-[13px] sm:gap-x-5 sm:text-sm">
         {socials.map((s) => {
           const isHttp = s.href.startsWith("http");
           return (
